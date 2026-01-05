@@ -1,0 +1,46 @@
+src/
+├── app.module.ts
+├── app.controller.ts
+├── app.service.ts
+├── main.ts
+│
+├── auth/
+│   ├── auth.module.ts
+│   ├── auth.controller.ts
+│   ├── auth.service.ts
+│   ├── jwt.strategy.ts
+│   ├── jwt.guard.ts
+│   ├── roles.guard.ts
+│   ├── roles.decorator.ts
+│
+├── post/
+│   ├── post.module.ts
+│   ├── post.controller.ts
+│   ├── post.service.ts
+│   └── dto/
+│       ├── create-post.dto.ts
+│       └── update-post.dto.ts
+│
+├── comment/
+│   ├── comment.module.ts
+│   ├── comment.controller.ts
+│   ├── comment.service.ts
+│
+├── like/
+│   ├── like.module.ts
+│   ├── like.controller.ts
+│   ├── like.service.ts
+│
+├── common/
+│   ├── decorators/
+│   │   └── user.decorator.ts
+│   ├── guards/
+│   │   └── auth.guard.ts
+│   ├── interceptors/
+│   │   └── response.interceptor.ts
+│   ├── filters/
+│   │   └── http-exception.filter.ts
+│   ├── middleware/
+│   │   └── logger.middleware.ts
+│   ├── pipes/
+│   │   └── parse-int.pipe.ts

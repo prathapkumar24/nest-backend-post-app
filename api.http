@@ -1,0 +1,43 @@
+@baseUrl = http://localhost:4000
+@token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjIsImVtYWlsIjoicHJhdGhhcGt1bWFyMjQwQGdtYWlsLmNvbSIsInJvbGVzIjpbIlVTRVIiLCJBRE1JTiJdLCJpYXQiOjE3Njc1OTY2NjIsImV4cCI6MTc2NzU5NzU2Mn0.23utvJmo51c1JP3VUnphT0Hyu5rqi_utYty5hxS-sv4
+
+### create post
+POST {{baseUrl}}/posts/ HTTP/1.1
+content-type: application/json
+Authorization: Bearer {{token}}
+
+{
+    "title": "Post 1",
+    "content": "post content"
+}
+
+###list posts
+
+GET {{baseUrl}}/posts  HTTP/1.1
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+###edit post 
+GET {{baseUrl}}/posts/1  HTTP/1.1
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+
+###update post 
+PATCH {{baseUrl}}/posts/2  HTTP/1.1
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+{
+    "title": "Post 2",
+    "content": "Hi This is my second post"
+}
+
+###delete post 
+DELETE {{baseUrl}}/posts/2  HTTP/1.1
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+###List roles
+GET {{baseUrl}}/auth/roles  HTTP/1.1
+Content-Type: application/json
